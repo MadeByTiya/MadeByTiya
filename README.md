@@ -1,4 +1,4 @@
-## Hi there 👋 ijm Tiya
+## Hi there 👋 im Tiya
 
 <!--
 **MadeByTiya/MadeByTiya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
